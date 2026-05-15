@@ -1,0 +1,169 @@
+@charset "UTF-8";
+/* 全局SCSS变量 */
+.container.data-v-73ceab1e {
+  padding: 30rpx;
+  min-height: 100vh;
+  background: #0f0f23;
+}
+.page-header.data-v-73ceab1e {
+  margin-bottom: 30rpx;
+}
+.page-title.data-v-73ceab1e {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #ffffff;
+  display: block;
+  margin-bottom: 8rpx;
+}
+.page-desc.data-v-73ceab1e {
+  font-size: 26rpx;
+  color: #a0a0b0;
+}
+/* 统计卡片 */
+.stats-card.data-v-73ceab1e {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  background: #16213e;
+  border-radius: 24rpx;
+  padding: 36rpx 20rpx;
+  margin-bottom: 30rpx;
+}
+.stat-item.data-v-73ceab1e {
+  -webkit-box-flex: 1;
+  -webkit-flex: 1;
+          flex: 1;
+  text-align: center;
+}
+.stat-value.data-v-73ceab1e {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: #ffffff;
+  display: block;
+}
+.stat-label.data-v-73ceab1e {
+  font-size: 24rpx;
+  color: #a0a0b0;
+  margin-top: 8rpx;
+  display: block;
+}
+.stat-divider.data-v-73ceab1e {
+  width: 2rpx;
+  height: 60rpx;
+  background: rgba(255, 255, 255, 0.1);
+}
+/* 记录列表 */
+.record-item.data-v-73ceab1e {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+  -webkit-justify-content: space-between;
+          justify-content: space-between;
+  background: #16213e;
+  border-radius: 16rpx;
+  padding: 28rpx 24rpx;
+  margin-bottom: 16rpx;
+}
+.record-date.data-v-73ceab1e {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #ffffff;
+  display: block;
+  margin-bottom: 8rpx;
+}
+.record-detail.data-v-73ceab1e {
+  font-size: 24rpx;
+  color: #a0a0b0;
+}
+.record-right.data-v-73ceab1e {
+  text-align: right;
+}
+.record-score.data-v-73ceab1e {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  -webkit-box-pack: center;
+  -webkit-justify-content: center;
+          justify-content: center;
+  margin-left: auto;
+  margin-bottom: 8rpx;
+}
+.record-score.excellent.data-v-73ceab1e {
+  background: rgba(0, 210, 160, 0.15);
+  border: 2rpx solid rgba(0, 210, 160, 0.4);
+}
+.record-score.good.data-v-73ceab1e {
+  background: rgba(78, 205, 196, 0.15);
+  border: 2rpx solid rgba(78, 205, 196, 0.4);
+}
+.record-score.fair.data-v-73ceab1e {
+  background: rgba(245, 166, 35, 0.15);
+  border: 2rpx solid rgba(245, 166, 35, 0.4);
+}
+.record-score.poor.data-v-73ceab1e {
+  background: rgba(233, 69, 96, 0.15);
+  border: 2rpx solid rgba(233, 69, 96, 0.4);
+}
+.record-score-value.data-v-73ceab1e {
+  font-size: 28rpx;
+  font-weight: 700;
+  color: #ffffff;
+}
+.record-corrections.data-v-73ceab1e {
+  font-size: 22rpx;
+  color: #6a6a7a;
+}
+/* 空状态 */
+.empty-state.data-v-73ceab1e {
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -webkit-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+          align-items: center;
+  padding: 120rpx 0;
+  gap: 16rpx;
+}
+.empty-icon.data-v-73ceab1e {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+.empty-title.data-v-73ceab1e {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #ffffff;
+}
+.empty-desc.data-v-73ceab1e {
+  font-size: 26rpx;
+  color: #a0a0b0;
+  margin-bottom: 30rpx;
+}
+.empty-btn.data-v-73ceab1e {
+  background: -webkit-linear-gradient(315deg, #e94560, #c23152);
+  background: linear-gradient(135deg, #e94560, #c23152);
+  border-radius: 50rpx;
+  padding: 20rpx 60rpx;
+}
+.empty-btn-text.data-v-73ceab1e {
+  color: #ffffff;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+

@@ -1,0 +1,20 @@
+{
+  "name": "太极拳AI纠错",
+  "appid": "",
+  "description": "基于AI的太极拳实时动作纠错小程序",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "wx1a715cc725cedbed",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true,
+      "postcss": true
+    },
+    "usingComponents": true,
+    "permission": {},
+    "requiredPrivateInfos": []
+  }
+}

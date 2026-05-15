@@ -1,0 +1,24 @@
+<view class="container data-v-9571c2fe">
+  <view class="page-header data-v-9571c2fe"><text class="page-title data-v-9571c2fe">动作指南</text><text class="page-desc data-v-9571c2fe">简化24式太极拳标准动作要领</text></view>
+  <view class="guide-list data-v-9571c2fe">
+    <block wx:for="{{moves}}" wx:for-item="move" wx:for-index="index" wx:key="key">
+      <view data-event-opts="{{[['tap',[['toggleExpand',[index]]]]]}}" class="guide-item data-v-9571c2fe" bindtap="__e">
+        <view class="guide-header data-v-9571c2fe">
+          <view class="guide-index data-v-9571c2fe">{{index+1}}</view><text class="guide-name data-v-9571c2fe">{{move.name}}</text><text class="guide-expand data-v-9571c2fe">{{expandedIndex===index?'−':'+'}}</text>
+        </view>
+        <block wx:if="{{expandedIndex===index}}">
+          <view class="guide-content data-v-9571c2fe"><text class="guide-tips data-v-9571c2fe">{{move.tips}}</text>
+            <block wx:if="{{move.keyAngles}}">
+              <view class="angle-refs data-v-9571c2fe"><text class="angle-title data-v-9571c2fe">关键角度参考：</text>
+                <block wx:for="{{move.keyAngles}}" wx:for-item="angle" wx:for-index="aIdx" wx:key="aIdx">
+                  <view class="angle-ref-item data-v-9571c2fe"><text class="angle-joint data-v-9571c2fe">{{angle.joint}}</text><text class="angle-value data-v-9571c2fe">{{angle.value+"° ± "+angle.tolerance+"°"}}</text></view>
+                </block>
+              </view>
+            </block>
+            <view data-event-opts="{{[['tap',[['startPractice',['$0'],[[['moves','key',move.key]]]]]]]}}" class="guide-action data-v-9571c2fe" catchtap="__e"><text class="guide-action-text data-v-9571c2fe">开始练习此招式</text></view>
+          </view>
+        </block>
+      </view>
+    </block>
+  </view>
+</view>
